@@ -14,11 +14,11 @@ x install tracker
 
 ## Code insight
 
-Total: **2,980** lines of code across **35** files in the top 5 languages.
+Total: **2,997** lines of code across **35** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 2,617 | 68 | 397 | 21 |
+| Rust | 2,634 | 68 | 398 | 21 |
 | Yaml | 301 | 35 | 14 | 7 |
 | Toml | 62 | 3 | 5 | 3 |
 | Markdown | 0 | 161 | 64 | 4 |
@@ -30,9 +30,9 @@ Total: **2,980** lines of code across **35** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.2.2` (2026-10-28)
-- **Last commit**: 2026-11-08
-- **Assets in release**: 4
+- **Latest**: `v0.2.3` (2026-12-08)
+- **Last commit**: 2026-12-08
+- **Assets in release**: 6
 
 ## Popularity
 
@@ -40,27 +40,29 @@ Total: **2,980** lines of code across **35** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 24 · **Merged PRs**: 17 · **Open PRs**: 1 · **Closed issues**: 9 · **Open issues**: 5 · **Commits**: 392
+- **Releases**: 25 · **Merged PRs**: 17 · **Open PRs**: 1 · **Closed issues**: 13 · **Open issues**: 1 · **Commits**: 395
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 4 | 0 |
-| last60d | 2026-10-09 | 1 | 2 | 1 | 1 | 5 | 14 |
-| 90d | 2026-09-09 | 3 | 2 | 1 | 3 | 5 | 38 |
-| last180d | 2026-06-11 | 3 | 2 | 1 | 3 | 5 | 41 |
-| 360d | 2025-12-13 | 8 | 10 | 1 | 3 | 5 | 89 |
-| last720d | 2024-12-18 | 21 | 16 | 1 | 7 | 5 | 327 |
+| 30d | 2026-11-09 | 1 | 0 | 0 | 4 | 0 | 3 |
+| last60d | 2026-10-10 | 2 | 2 | 1 | 5 | 1 | 17 |
+| 90d | 2026-09-10 | 4 | 2 | 1 | 7 | 1 | 41 |
+| last180d | 2026-06-12 | 4 | 2 | 1 | 7 | 1 | 44 |
+| 360d | 2025-12-14 | 9 | 10 | 1 | 7 | 1 | 92 |
+| last720d | 2024-12-19 | 22 | 16 | 1 | 11 | 1 | 330 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [tracker-linux-x86_64.tar.zst](https://github.com/ShenMian/tracker/releases/download/v0.2.2/tracker-linux-x86_64.tar.zst) | 4.7 MiB | `native/linux/x64` |
-| [tracker-macos-aarch64.tar.zst](https://github.com/ShenMian/tracker/releases/download/v0.2.2/tracker-macos-aarch64.tar.zst) | 4.5 MiB | `native/darwin/arm64` |
-| [tracker-macos-x86_64.tar.zst](https://github.com/ShenMian/tracker/releases/download/v0.2.2/tracker-macos-x86_64.tar.zst) | 4.4 MiB | `native/darwin/x64` |
-| [tracker-windows-x86_64.zip](https://github.com/ShenMian/tracker/releases/download/v0.2.2/tracker-windows-x86_64.zip) | 3.9 MiB | `native/win/x64` |
+| [tracker-linux-aarch64.tar.zst](https://github.com/ShenMian/tracker/releases/download/v0.2.3/tracker-linux-aarch64.tar.zst) | 4.4 MiB | `native/linux/arm64` |
+| [tracker-linux-x86_64.tar.zst](https://github.com/ShenMian/tracker/releases/download/v0.2.3/tracker-linux-x86_64.tar.zst) | 4.5 MiB | `native/linux/x64` |
+| [tracker-macos-aarch64.tar.zst](https://github.com/ShenMian/tracker/releases/download/v0.2.3/tracker-macos-aarch64.tar.zst) | 4.3 MiB | `native/darwin/arm64` |
+| [tracker-macos-x86_64.tar.zst](https://github.com/ShenMian/tracker/releases/download/v0.2.3/tracker-macos-x86_64.tar.zst) | 4.3 MiB | `native/darwin/x64` |
+| [tracker-windows-aarch64.zip](https://github.com/ShenMian/tracker/releases/download/v0.2.3/tracker-windows-aarch64.zip) | 4.0 MiB | `native/win/arm64` |
+| [tracker-windows-x86_64.zip](https://github.com/ShenMian/tracker/releases/download/v0.2.3/tracker-windows-x86_64.zip) | 4.1 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -71,4 +73,4 @@ Install metadata for tracker lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:00:12Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:37:09Z._
