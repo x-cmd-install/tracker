@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 4606891,
       "digest": "sha256:33ecf93b4010d0782cc455a588ec2855c9f738ffec4bd838ec8c0a742b6b9244",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-08T19:30:35Z",
       "updated_at": "2026-12-08T19:30:36Z",
       "browser_download_url": "https://github.com/ShenMian/tracker/releases/download/v0.2.3/tracker-linux-aarch64.tar.zst"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 4725196,
       "digest": "sha256:d9f177484b91a155425e9130b58659175b67bb02b3611c37ab6de45182c5bbf7",
-      "download_count": 1,
+      "download_count": 4,
       "created_at": "2026-12-08T19:30:35Z",
       "updated_at": "2026-12-08T19:30:36Z",
       "browser_download_url": "https://github.com/ShenMian/tracker/releases/download/v0.2.3/tracker-linux-x86_64.tar.zst"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 4558896,
       "digest": "sha256:ff1d01154496431d12f2677c83a7765799309fb03403288f67fd2557f675295e",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-08T19:30:35Z",
       "updated_at": "2026-12-08T19:30:36Z",
       "browser_download_url": "https://github.com/ShenMian/tracker/releases/download/v0.2.3/tracker-macos-aarch64.tar.zst"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 4556124,
       "digest": "sha256:6963a2c0093acdc2b8714b9008f6830b0013f3405b10527895a55f118ed463a4",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-08T19:30:35Z",
       "updated_at": "2026-12-08T19:30:36Z",
       "browser_download_url": "https://github.com/ShenMian/tracker/releases/download/v0.2.3/tracker-macos-x86_64.tar.zst"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 4164216,
       "digest": "sha256:40694765cb594460e1a6978b089e1d140953f031322c4e416aec7c2e027c0adf",
-      "download_count": 1,
+      "download_count": 6,
       "created_at": "2026-12-08T19:30:35Z",
       "updated_at": "2026-12-08T19:30:36Z",
       "browser_download_url": "https://github.com/ShenMian/tracker/releases/download/v0.2.3/tracker-windows-aarch64.zip"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 4248089,
       "digest": "sha256:bbc113fb1e7dfbd7d1d9b7e9e65398feae578af4c763f8020d098d95d99d0976",
-      "download_count": 14,
+      "download_count": 24,
       "created_at": "2026-12-08T19:30:36Z",
       "updated_at": "2026-12-08T19:30:37Z",
       "browser_download_url": "https://github.com/ShenMian/tracker/releases/download/v0.2.3/tracker-windows-x86_64.zip"
