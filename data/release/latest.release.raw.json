@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 4725196,
       "digest": "sha256:d9f177484b91a155425e9130b58659175b67bb02b3611c37ab6de45182c5bbf7",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-08T19:30:35Z",
       "updated_at": "2026-12-08T19:30:36Z",
       "browser_download_url": "https://github.com/ShenMian/tracker/releases/download/v0.2.3/tracker-linux-x86_64.tar.zst"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 4248089,
       "digest": "sha256:bbc113fb1e7dfbd7d1d9b7e9e65398feae578af4c763f8020d098d95d99d0976",
-      "download_count": 24,
+      "download_count": 29,
       "created_at": "2026-12-08T19:30:36Z",
       "updated_at": "2026-12-08T19:30:37Z",
       "browser_download_url": "https://github.com/ShenMian/tracker/releases/download/v0.2.3/tracker-windows-x86_64.zip"
